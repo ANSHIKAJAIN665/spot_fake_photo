@@ -1,0 +1,28 @@
+Problem
+
+Detect whether an image is:
+
+Real photo
+Photo of a screen
+Dataset
+167 images
+Real and screen photos
+Different lighting and angles
+Method
+MobileNetV3Small (ImageNet pretrained)
+1280-dimensional embeddings
+Logistic Regression classifier
+Results
+Test Accuracy: 100%
+5-Fold CV Accuracy: 97.59%
+Precision: 98.82%
+Recall: 96.47%
+F1 Score: 97.61%
+Latency: 92.01 ms/image (Laptop CPU)
+Cost: ≈ $0/image (on-device inference)
+Future Work
+Larger dataset
+More device types
+TensorFlow Lite conversion
+Quantization
+Continuous retraining with new fraud examples
